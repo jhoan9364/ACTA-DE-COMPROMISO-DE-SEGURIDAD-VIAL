@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acta de Compromiso de Seguridad Vial F-HSEQ-122</title>
+    
+    <!-- Carga de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Estilos para los campos de rellenar */
+        .fill-in {
+            display: inline-block;
+            border: none;
+            border-bottom: 1px solid #333;
+            padding: 0 4px;
+            margin: 0 4px;
+            min-width: 120px;
+            background-color: transparent;
+            font-family: inherit;
+            font-size: inherit;
+        }
+        .fill-in:focus {
+            outline: none;
+            border-bottom: 2px solid #3b82f6;
+        }
+        .fill-in-short {
+            min-width: 60px;
+        }
+        .fill-in-full {
+            width: 90%;
+        }
+
+        /* Estilos de impresión */
+        @media print {
+            .no-print {
+                display: none !important;
+            }
+            body {
+                background-color: #fff;
+                font-size: 9pt; /* Reducir tamaño de fuente global para imprimir */
+            }
+            .container {
+                box-shadow: none;
+                margin: 0;
+                padding: 0.5rem; /* Menos padding */
+                max-width: 100%;
+                border: none;
+            }
+            h1 {
+                font-size: 1.1rem;
+            }
+            h2 {
+                font-size: 1rem;
+            }
+            p, label, div, td, th {
+                font-size: 9pt; /* Asegurar fuente pequeña */
+                line-height: 1.2; /* Compactar líneas */
+            }
+            input[type="radio"] {
+                transform: scale(0.9);
+            }
+            img {
+                max-width: 100%;
+                height: 14px; /* Logo más pequeño */
+                opacity: 0.8;
+            }
+            hr {
+                margin-top: 2px;
+                margin-bottom: 4px;
+            }
+            .py-1, .py-2 { padding-top: 1px; padding-bottom: 1px; }
+            .mb-1, .mb-2, .mb-3, .mb-4, .mb-6 { margin-bottom: 0.25rem; }
+            .mt-1, .mt-2, .mt-4, .mt-6, .mt-8 { margin-top: 0.25rem; }
+            /* Asegurar que los fondos y colores se impriman */
+            body {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            table, th, td {
+                border-width: 1px;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-100 font-sans text-sm">
+
+    
+    <!-- Contenedor principal -->
+    <div class="container mx-auto max-w-4xl bg-white shadow-lg rounded-lg my-6 p-6">
+        
+        
+        <!-- Encabezado del documento -->
+        <div class="grid grid-cols-3 gap-4 mb-2 items-start">
+            <div class="flex justify-start items-center">
+                <!-- Logo de la empresa -->
+                <img src="https://i.postimg.cc/VNSN6KgD/LOGO-OK.png" alt="LOGO-OK" class="h-16">
+            </div>
+            <div class="text-center">
+                <h1 class="text-lg font-bold text-gray-800">ACTA DE COMPROMISO DE SEGURIDAD VIAL</h1>
+            </div>
+            <div class="text-xs text-gray-700 border border-gray-300 p-2 rounded">
+                <p><strong>CÓDIGO:</strong> F-HSEQ-122</p>
+                <p><strong>REVISADO:</strong> JUNIO 2025</p>
+                <p><strong>VERSIÓN:</strong> 2</p>
+            </div>
+        </div>
+        <hr class="mb-3 border-gray-300">
+
+        
+        <!-- Información del empleado -->
+        <div class="grid grid-cols-3 gap-x-4 gap-y-2 mb-3 text-xs">
+            <div>
+                <label for="nombre" class="block font-medium text-gray-700">Nombre:</label>
+                <input type="text" id="nombre" class="fill-in w-full">
+            </div>
+            <div>
+                <label for="cedula" class="block font-medium text-gray-700">Cédula:</label>
+                <input type="text" id="cedula" class="fill-in w-full">
+            </div>
+            <div>
+                <label for="licencia" class="block font-medium text-gray-700">N° Licencia:</label>
+                <input type="text" id="licencia" class="fill-in w-full">
+            </div>
+            <div>
+                <label for="cargo" class="block font-medium text-gray-700">Cargo:</label>
+                <input type="text" id="cargo" class="fill-in w-full">
+            </div>
+            <div>
+                <label for="categoria" class="block font-medium text-gray-700">Categoría:</label>
+                <input type="text" id="categoria" class="fill-in w-full">
+            </div>
+            <div>
+                <label for="vencimiento" class="block font-medium text-gray-700">Vencimiento:</label>
+                <input type="date" id="vencimiento" class="fill-in w-full">
+            </div>
+            <div>
+                <label for="vehiculo" class="block font-medium text-gray-700">Tipo de vehículo:</label>
+                <input type="text" id="vehiculo" class="fill-in w-full">
+            </div>
+            <div>
+                <label for="experiencia" class="block font-medium text-gray-700">Experiencia:</label>
+                <input type="text" id="experiencia" class="fill-in w-full">
+            </div>
+             <div>
+                <label for="verifica_th" class="block font-medium text-gray-700">Nombre de quien verifica T.H:</label>
+                <input type="text" id="verifica_th" class="fill-in w-full">
+            </div>
+            <div class="col-span-3">
+                <label for="observaciones" class="block font-medium text-gray-700">Observaciones:</label>
+                <input type="text" id="observaciones" class="fill-in w-full">
+            </div>
+        </div>
+        
+        <h2 class="text-md font-bold text-gray-800 bg-gray-100 p-2 rounded text-center my-3">ACTA DE COMPROMISO EN SEGURIDAD VIAL</h2>
+
+        <!-- Sección de compromisos -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-6 text-xs space-y-1 md:space-y-0">
+            <!-- Columna Izquierda -->
+            <div class="space-y-1">
+                <p>1. Respeto a los peatones, los motociclistas y demás usuarios de la vía.</p>
+                <p>2. Respeto a las señales de transito.</p>
+                <p>3. Realizo pausas activas por lo menos cada 3 horas.</p>
+                <p>4. Mantener una actitud defensiva todo el tiempo para evitar accidentes y cordialidad para con los demás usuarios de la vía.</p>
+                <p>5. Realizar la inspección pre operacional del vehículo diariamente y reportar cualquier novedad al supervisor o jefe inmediato.</p>
+                <p>6. Cumplir con todas las normas de tránsito y manejo defensivo.</p>
+                <p>7. Usar el cinturón de seguridad siempre que el vehículo esté en movimiento y asegurarse que todos los pasajeros también lo usen.</p>
+                <p>8. No ingerir bebidas alcohólicas y permitir que se le realice la prueba de alcoholimetría cuando se requiera.</p>
+                <div>
+                    <p>9. No exceder bajo ninguna circunstancia los límites de velocidad establecidos por el Gobierno Nacional y además en las establecidas en los campos de operación:</p>
+                    <!-- Tabla de Límites de Velocidad -->
+                    <table class="min-w-full border border-gray-300 text-xs my-2">
+                        <thead class="bg-gray-100">
+                            <tr>
+                                <th class="border border-gray-300 p-1 text-left">TIPO DE VÍA</th>
+                                <th class="border border-gray-300 p-1 text-left">VACÍO</th>
+                                <th class="border border-gray-300 p-1 text-left">CARGADO</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="border border-gray-300 p-1">Vías nacionales pavimentadas</td>
+                                <td class="border border-gray-300 p-1">73 km/h</td>
+                                <td class="border border-gray-300 p-1">63 km/h</td>
+                            </tr>
+                            <tr>
+                                <td class="border border-gray-300 p-1">Vías secundarias pavimentadas</td>
+                                <td class="border border-gray-300 p-1">60 km/h</td>
+                                <td class="border border-gray-300 p-1">40 km/h</td>
+                            </tr>
+                            <tr>
+                                <td class="border border-gray-300 p-1">Zonas urbanas</td>
+                                <td class="border border-gray-300 p-1">25 km/h</td>
+                                <td class="border border-gray-300 p-1">25 km/h</td>
+                            </tr>
+                            <tr>
+                                <td class="border border-gray-300 p-1">Veredas, caseríos y escuelas</td>
+                                <td class="border border-gray-300 p-1">25 km/h</td>
+                                <td class="border border-gray-300 p-1">25 km/h</td>
+                            </tr>
+                            <tr>
+                                <td class="border border-gray-300 p-1">Vías destapadas</td>
+                                <td class="border border-gray-300 p-1">25 km/h</td>
+                                <td class="border border-gray-300 p-1">25 km/h</td>
+                            </tr>
+                            <tr>
+                                <td class="border border-gray-300 p-1">Dentro de áreas operativas</td>
+                                <td class="border border-gray-300 p-1">10 km/h</td>
+                                <td class="border border-gray-300 p-1">10 km/h</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+            <!-- Columna Derecha -->
+            <div class="space-y-1">
+                <p>10. No hablar por radioteléfono o teléfono celular mientras conduce.</p>
+                <p>11. Transitar con las luces encendidas todo el tiempo.</p>
+                <p>12. Hacer buen uso de las áreas parqueo y parquear siempre en reversa.</p>
+                <p>13. Abstenerse de conducir cuando se encuentra cansado, trasnochado o bajo efectos de medicamentos que producen somnolencia.</p>
+                <p>14. No tanquear con el vehículo encendido y dentro de el, ni celular mientras tanquea.</p>
+                <p>15. No transportar combustibles, ni elementos sueltos tales como herramientas, extintores u otros elementos dentro de la cabina.</p>
+                <p>16. No transportar pasajeros en la cabina o en el espacio de carga, ni utilizar los vehículos para otros fines diferentes a los que fueron diseñados.</p>
+                <p>17. Reportar todo Incidente en el cual esté involucrado. De igual forma informar toda condición peligrosa que se observe en la vía o en el vehículo.</p>
+                <p>18. No mover el vehículo en caso de incidente, hasta tanto no se hayan recogido las evidencias y tomado el respectivo informe y registro fotográfico.</p>
+                <p>19. Estar dispuesto a recibir todas las instrucciones pertinentes en diferentes oportunidades y lugares como inducciones, charlas, conferencias y participar en campañas de estricto cumplimiento para prevenir accidente.</p>
+                <p>20. No hacer uso del vehículo para diligencias personales.</p>
+                <p>21. No transitar en horarios no permitidos por la empresa sin la respectiva autorización.</p>
+            </div>
+        </div>
+
+        
+        <!-- Sección de Motivo y Compromiso -->
+        <div class="mt-4 space-y-3 text-xs">
+            <div>
+                <label for="motivo" class="block font-medium text-gray-700">Motivo del acta:</label>
+                <input type="text" id="motivo" class="fill-in w-full">
+            </div>
+            <div>
+                <label for="compromiso" class="block font-medium text-gray-700">Compromiso del conductor:</label>
+                <input type="text" id="compromiso" class="fill-in w-full">
+            </div>
+        </div>
+
+        
+        <!-- Sección de firmas -->
+        <div class="grid grid-cols-2 gap-x-8 mt-6 pt-6 text-xs">
+            <div>
+                <label for="firma_empleado" class="block font-medium text-gray-700">Firma del Conductor:</label>
+                <input type="text" id="firma_empleado" class="fill-in w-full mt-1" placeholder="Escriba el nombre completo">
+            </div>
+            <div>
+                <label for="firma_inductor" class="block font-medium text-gray-700">Firma del verificador T.H:</label>
+                <input type="text" id="firma_inductor" class="fill-in w-full mt-1" placeholder="Escriba el nombre completo">
+            </div>
+        </div>
+
+        
+        <!-- Botón de imprimir (no se muestra al imprimir) -->
+        <div class="text-center mt-6 no-print">
+            <button onclick="window.print()" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded-lg shadow-md transition duration-300 ease-in-out">
+                Imprimir o Guardar como PDF
+            </button>
+        </div>
+
+    </div>
+
+</body>
+</html>
